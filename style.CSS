@@ -1,0 +1,23 @@
+body {
+    background-color:antiquewhite;
+    font-family:Verdana, Geneva, Tahoma, sans-ser;
+}
+.titulo{
+text-align: center;
+color:#654321;
+}
+.subtitulo{
+ color:#493327;
+ text-align: center;
+}
+.tabela{
+    color:brown;
+    text-align: center;
+}
+.tr{
+    color: burlywood;
+}
+.ultimoparag{
+    text-align:justify;
+    color: black;
+}
